@@ -1,0 +1,43 @@
+# Genomics plotting workshop
+
+This repository contains three self-contained plotting demonstrations for human functional-genomics data. Coordinates use human hg19 / GRCh37.
+
+## Workflows
+
+### 1. TNFRSF1A regional BigWigs
+
+See [`1_plot_TNFRSF1A/`](1_plot_TNFRSF1A/) for CD4+, CD8+, and CD14+ ATAC-seq BigWigs and WASHU Epigenome Browser instructions.
+
+### 2. RNA-seq volcano plots
+
+[`2_plot_RNA_Volcano/`](2_plot_RNA_Volcano/) reads the original CD4, CD8, and CD14 DESeq2 results and plots them with `EnhancedVolcano`.
+
+```sh
+Rscript 2_plot_RNA_Volcano/02_make_volcano_plot.R
+```
+
+Outputs are written to `2_plot_RNA_Volcano/outputs/`.
+
+The data come from the supplementary material for [Comprehensive epigenomic profiling reveals the extent of disease-specific chromatin states and informs target discovery in ankylosing spondylitis](https://www.sciencedirect.com/science/article/pii/S2666979X23000721).
+
+### 3. B3GNT2 / rs4672505 locus plot
+
+[`3_plot_B3GNT2/`](3_plot_B3GNT2/) contains the BED interval, regional CD8+ ATAC BigWig, Gviz script, and JPEG output.
+
+```sh
+Rscript 3_plot_B3GNT2/03_plot_B3GNT2_locus.R
+```
+
+The current view is hg19 `chr2:62,400,000-62,600,000`. Output is written to `3_plot_B3GNT2/outputs/`.
+
+## R packages
+
+```r
+install.packages("readxl")
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install(c("EnhancedVolcano", "Gviz", "rtracklayer"))
+```
+
+## Scope
+
+Regional BigWigs are reduced visualization tracks, not whole-genome files, and are intended for browser display and teaching rather than downstream quantitative analysis.
