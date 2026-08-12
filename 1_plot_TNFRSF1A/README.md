@@ -32,9 +32,9 @@ Using hg38 or another assembly will place the tracks at the wrong coordinates or
 ### Remote track URLs
 
 ```text
-https://github.com/abrown44/test-bigwig/raw/refs/heads/main/TNFRSF1A/ATAC_HV_CD4_TNFRSF1A_hg19_chr12_5438500-7452500.bw
-https://github.com/abrown44/test-bigwig/raw/refs/heads/main/TNFRSF1A/ATAC_HV_CD8_TNFRSF1A_hg19_chr12_5438500-7452500.bw
-https://github.com/abrown44/test-bigwig/raw/refs/heads/main/TNFRSF1A/ATAC_HV_CD14_TNFRSF1A_hg19_chr12_5438500-7452500.bw
+https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD4_TNFRSF1A_hg19_chr12_5438500-7452500.bw
+https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD8_TNFRSF1A_hg19_chr12_5438500-7452500.bw
+https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD14_TNFRSF1A_hg19_chr12_5438500-7452500.bw
 ```
 
 ## View the TNFRSF1A region
@@ -52,6 +52,10 @@ chr12:6,436,000-6,452,000
 ```
 
 The browser should show the CD4+, CD8+, and CD14+ accessibility tracks aligned to the same hg19 genomic coordinates.
+
+## Data source
+
+The ATAC-seq BigWig was derived from [Zenodo record 15792065](https://zenodo.org/records/15792065).
 
 ## Track scope
 

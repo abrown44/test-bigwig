@@ -22,7 +22,7 @@ The data come from the supplementary material for [Comprehensive epigenomic prof
 
 ### 3. B3GNT2 / rs4672505 locus plot
 
-[`3_plot_B3GNT2/`](3_plot_B3GNT2/) contains the BED interval, regional CD8+ ATAC BigWig, Gviz script, and JPEG output.
+[`3_plot_B3GNT2/`](3_plot_B3GNT2/) contains the Gviz script and JPEG output. The script embeds the rs4672505 coordinates and downloads the regional CD8+ ATAC BigWig temporarily from GitHub.
 
 ```sh
 Rscript 3_plot_B3GNT2/03_plot_B3GNT2_locus.R
@@ -35,9 +35,9 @@ The current view is hg19 `chr2:62,400,000-62,600,000`. Output is written to `3_p
 ```r
 install.packages("readxl")
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-BiocManager::install(c("EnhancedVolcano", "Gviz", "rtracklayer"))
+BiocManager::install(c("EnhancedVolcano", "Gviz"))
 ```
 
 ## Scope
 
-Regional BigWigs are reduced visualization tracks, not whole-genome files, and are intended for browser display and teaching rather than downstream quantitative analysis.
+The regional ATAC BigWigs came from [Zenodo record 15792065](https://zenodo.org/records/15792065) and are reduced visualization tracks, not whole-genome files, and are intended for browser display and teaching rather than downstream quantitative analysis.
