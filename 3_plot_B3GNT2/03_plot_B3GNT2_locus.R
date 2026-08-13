@@ -4,17 +4,14 @@ suppressPackageStartupMessages(library(Gviz))
 script_file <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
 plot_dir <- if (!is.na(script_file)) dirname(normalizePath(script_file)) else getwd()
 output_file <- file.path(plot_dir, "outputs", "B3GNT2_rs4672505_locus.jpg")
-bigwig_url <- "https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/3_plot_B3GNT2/ATAC_HV_CD8_B3GNT2_hg19_chr2_61423248-63451866.bw"
-bigwig_file <- tempfile(fileext = ".bw")
-download.file(bigwig_url, bigwig_file, mode = "wb", quiet = TRUE)
-on.exit(unlink(bigwig_file), add = TRUE)
+bed_file <- file.path(plot_dir, "rs4672505.bed")
+bigwig_file <- file.path(plot_dir, "ATAC_HV_CD8_B3GNT2_hg19_chr2_61423248-63451866.bw")
+if (!file.exists(bed_file)) stop("Missing input: ", bed_file)
+if (!file.exists(bigwig_file)) stop("Missing input: ", bigwig_file)
 dir.create(dirname(output_file), showWarnings = FALSE, recursive = TRUE)
 
-snp <- GRanges(
-  seqnames = "chr2",
-  ranges = IRanges(62560331, 62560332),
-  name = "rs4672505"
-)
+snp <- rtracklayer::import(bed_file)
+if (length(snp) == 0) stop("The BED file contains no intervals.")
 chromosome <- as.character(seqnames(snp)[1])
 region_start <- 62400000
 region_end <- 62600000

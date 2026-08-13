@@ -4,7 +4,8 @@ This folder contains everything needed to plot the supplied CD8+ ATAC-seq signal
 
 ## Files
 
-- The script downloads the regional CD8+ ATAC BigWig from GitHub to a temporary file.
+- `rs4672505.bed` — the SNP interval.
+- `ATAC_HV_CD8_B3GNT2_hg19_chr2_61423248-63451866.bw` — the local regional CD8+ ATAC BigWig.
 - `03_plot_B3GNT2_locus.R` — the plotting script.
 
 GitHub raw URL for browser use:
@@ -40,13 +41,13 @@ The output is written to:
 3_plot_B3GNT2/outputs/B3GNT2_rs4672505_locus.jpg
 ```
 
-The script downloads the public BigWig temporarily, embeds the rs4672505 coordinates, and does not require local input data. It does not perform downstream statistical analysis.
+The script assumes the BED and BigWig files are already in this folder. It reads them locally and does not download or perform downstream statistical analysis.
 
 ## R requirement
 
-The script requires Bioconductor’s `Gviz` package. Install it once with:
+The script requires Bioconductor’s `Gviz` and `rtracklayer` packages. Install them once with:
 
 ```r
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-BiocManager::install("Gviz")
+BiocManager::install(c("Gviz", "rtracklayer"))
 ```
