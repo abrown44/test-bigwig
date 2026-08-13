@@ -26,7 +26,7 @@ Using hg38 or another assembly will place the tracks at the wrong coordinates or
 2. Choose **GO TO THE BROWSER**.
 3. Select the **Human / hg19** genome.
 4. Open **Tracks → Remote Tracks**.
-5. Paste the three BigWig URLs below, one per line.
+5. Paste the BigWig URLs below, one for each track.
 6. Add or load the remote tracks.
 
 ### Remote track URLs
