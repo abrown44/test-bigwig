@@ -18,7 +18,7 @@ Rscript 2_plot_RNA_Volcano/02_make_volcano_plot.R
 
 Outputs are written to `2_plot_RNA_Volcano/outputs/`.
 
-The data come from the supplementary material for [Comprehensive epigenomic profiling reveals the extent of disease-specific chromatin states and informs target discovery in ankylosing spondylitis](https://www.sciencedirect.com/science/article/pii/S2666979X23000721).
+The data come from the supplementary material for [Comprehensive epigenomic profiling reveals the extent of disease-specific chromatin states and informs target discovery in ankylosing spondylitis](https://www.sciencedirect.com/science/article/pii/S2666979X23000721). The supplementary workbook is not stored in the repository; download it from the original manuscript before running the script.
 
 ### 3. B3GNT2 / rs4672505 locus plot
 

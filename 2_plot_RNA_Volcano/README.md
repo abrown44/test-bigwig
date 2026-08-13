@@ -8,9 +8,10 @@ The data come from the supplementary material associated with:
 
 ## Contents
 
-- `1-s2.0-S2666979X23000721-mmc3.xlsx` — supplementary workbook containing the `CD4`, `CD8`, and `CD14` DESeq2 result tables.
 - `02_make_volcano_plot.R` — plotting script.
 - `outputs/` — generated PNG volcano plots.
+
+The supplementary workbook is not stored in this repository. Download `1-s2.0-S2666979X23000721-mmc3.xlsx` from the [original manuscript supplementary material](https://www.sciencedirect.com/science/article/pii/S2666979X23000721), then place it in this folder before running the script.
 
 Each workbook sheet contains the original DESeq2-style columns, including `log2FoldChange`, `pvalue`, `padj`, and gene `name`. The script reads those reported statistics directly; it does not rerun DESeq2 or perform additional differential-expression analysis.
 
@@ -28,7 +29,7 @@ The script uses `readxl` to read the workbook and `EnhancedVolcano` to create on
 - `outputs/02_RNA_CD8_volcano.png`
 - `outputs/02_RNA_CD14_volcano.png`
 
-The script is path-safe: it finds the workbook and writes outputs relative to its own folder, so it also works when run from inside `2_plot_RNA_Volcano/`:
+The script is path-safe: it finds the local workbook and writes outputs relative to its own folder, so it also works when run from inside `2_plot_RNA_Volcano/`:
 
 ```sh
 cd 2_plot_RNA_Volcano

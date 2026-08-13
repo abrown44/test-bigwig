@@ -9,7 +9,7 @@ project_dir <- if (!is.na(script_file)) dirname(normalizePath(script_file)) else
 input_file <- file.path(project_dir, "1-s2.0-S2666979X23000721-mmc3.xlsx")
 output_dir <- file.path(project_dir, "outputs")
 
-if (!file.exists(input_file)) stop("Missing input: ", input_file)
+if (!file.exists(input_file)) stop("Missing workbook: ", input_file, "\nDownload it from the original manuscript supplementary material: https://www.sciencedirect.com/science/article/pii/S2666979X23000721")
 dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
 
 for (cell_type in c("CD4", "CD8", "CD14")) {
