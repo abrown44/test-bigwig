@@ -31,9 +31,18 @@ Using hg38 or another assembly will place the tracks at the wrong coordinates or
 
 ### Remote track URLs
 
+### CD4
 ```text
 https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD4_TNFRSF1A_hg19_chr12_5438500-7452500.bw
+```
+
+### CD8
+```text
 https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD8_TNFRSF1A_hg19_chr12_5438500-7452500.bw
+```
+
+### CD14
+```text
 https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plot_TNFRSF1A/ATAC_HV_CD14_TNFRSF1A_hg19_chr12_5438500-7452500.bw
 ```
 
@@ -42,13 +51,13 @@ https://github.com/abrown44/genomics-plotting-workshop/raw/refs/heads/main/1_plo
 The tracks cover this broad region:
 
 ```text
-chr12:5,438,500-7,452,500
+chr12:5438500-7452500
 ```
 
 For a closer view around the TNFRSF1A locus, enter:
 
 ```text
-chr12:6,436,000-6,452,000
+chr12:6436000-6452000
 ```
 
 The browser should show the CD4+, CD8+, and CD14+ accessibility tracks aligned to the same hg19 genomic coordinates.
